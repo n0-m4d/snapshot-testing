@@ -39,6 +39,19 @@
             true,
             false
         ],
+        "float": 3.2,
+        "floats": [
+            2.2,
+            0.4,
+            0.1
+        ],
+        "intOrFloat": [
+            2.2,
+            0,
+            0,
+            3,
+            0.72
+        ],
         "objects": [
             {
                 "id": 123
